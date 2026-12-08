@@ -1,0 +1,301 @@
+
+/* 전체 기본 설정 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5f7fa;
+  color: #26364a;
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", sans-serif;
+}
+
+/* 전체 화면 */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 45px 35px;
+}
+
+/* 상단 제목 */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+.subtitle {
+  color: #8795a8;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.header h1 {
+  font-size: 29px;
+  letter-spacing: 1px;
+  margin: 0;
+  color: #243b59;
+}
+
+.semester {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #294568;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* 섹션 공통 */
+.add-section,
+.list-section {
+  background: white;
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 24px;
+  border: 1px solid #e8edf3;
+}
+
+h2 {
+  font-size: 17px;
+  margin: 0 0 20px;
+}
+
+/* 강의록 추가 입력창 */
+#lecture-form {
+  display: flex;
+  gap: 12px;
+}
+
+#lecture-form input {
+  flex: 1;
+  min-width: 0;
+  height: 45px;
+  padding: 0 14px;
+  border: 1px solid #dce3ec;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+#lecture-form input:focus {
+  border-color: #58799f;
+}
+
+#lecture-form button {
+  padding: 0 20px;
+  border: none;
+  border-radius: 8px;
+  background: #294568;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+#lecture-form button:hover {
+  background: #1d3451;
+}
+
+/* 목록 상단 */
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #294568;
+  padding-bottom: 15px;
+  margin-bottom: 10px;
+}
+
+.list-header h2 {
+  margin: 0;
+}
+
+.list-header span {
+  color: #9aa6b5;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+/* 강의록 목록 */
+#lecture-list {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 강의록 한 줄 */
+.lecture-card {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 5px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.lecture-subject {
+  font-weight: 600;
+  color: #294568;
+}
+
+.lecture-name {
+  color: #49586b;
+  font-size: 14px;
+}
+
+.lecture-progress {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+/* 회독 표시 */
+.review-mark {
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dce3ec;
+  border-radius: 5px;
+  color: #294568;
+}
+
+/* 태블릿 및 모바일 */
+@media (max-width: 700px) {
+  .container {
+    padding: 25px 16px;
+  }
+
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .add-section,
+  .list-section {
+    padding: 20px 15px;
+  }
+
+  #lecture-form {
+    flex-direction: column;
+  }
+
+  #lecture-form button {
+    height: 43px;
+  }
+
+  .lecture-card {
+    grid-template-columns: 0.8fr 1.5fr 1fr;
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  .review-mark {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* 과목별 그룹 */
+.subject-group {
+  margin-bottom: 28px;
+}
+
+.subject-title {
+  color: #294568;
+  font-size: 16px;
+  padding: 12px 5px;
+  border-bottom: 1px solid #dce3ec;
+}
+
+/* 강의록 카드 */
+.lecture-card {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.5fr;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 5px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.lecture-name {
+  font-size: 14px;
+}
+
+/* 회독 표시 */
+.lecture-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.review-count {
+  font-size: 12px;
+  color: #8290a2;
+  white-space: nowrap;
+}
+
+/* 버튼 */
+.lecture-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+.lecture-actions button {
+  border: 1px solid #dce3ec;
+  border-radius: 6px;
+  padding: 7px 9px;
+  background: white;
+  color: #53657c;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.lecture-actions button:first-child {
+  background: #294568;
+  border-color: #294568;
+  color: white;
+}
+
+.lecture-actions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .lecture-card {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .lecture-progress {
+    justify-content: flex-start;
+  }
+
+  .lecture-actions {
+    justify-content: flex-start;
+  }
+}
+
+/* 학점 입력창 */
+#credit-input {
+  width: 90px;
+  min-width: 90px;
+}
+
+/* 과목명 및 학점 */
+.subject-title {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: #294568;
+  padding: 15px 5px;
+  border-bottom: 1px solid #dce3ec;
+}

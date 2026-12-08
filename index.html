@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REVIEW TRACKER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- 상단 제목 -->
+    <header class="header">
+      <div>
+        <p class="subtitle">MY STUDY TRACKER</p>
+        <h1>REVIEW TRACKER</h1>
+      </div>
+
+      <div class="semester">
+        <span>2026</span>
+        <span>2학기</span>
+      </div>
+    </header>
+
+    <!-- 강의록 추가 -->
+    <section class="add-section">
+      <h2>새로운 강의록 추가</h2>
+
+      <form id="lecture-form">
+        <input
+          type="text"
+          id="subject-input"
+          placeholder="과목명 (예: 생리학)"
+          required
+        >
+
+<input
+  type="number"
+  id="credit-input"
+  placeholder="학점"
+  min="1"
+  step="1"
+  required
+>
+
+        <input
+          type="text"
+          id="lecture-input"
+          placeholder="강의록명 (예: 신경계 총론)"
+          required
+        >
+
+        <button type="submit">+ 추가하기</button>
+      </form>
+    </section>
+
+    <!-- 강의록 목록 -->
+    <section class="list-section">
+      <div class="list-header">
+        <h2>시험 범위</h2>
+        <span>REVIEW COUNT</span>
+      </div>
+
+      <div id="lecture-list">
+        <!-- JavaScript로 강의록 목록이 표시될 공간 -->
+      </div>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
